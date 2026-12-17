@@ -2,7 +2,7 @@
 
 **Software Engineer · Founder of [Busara Digital](https://busaradigital.com/)**
 
-I build mobile applications and business systems that help organizations digitize processes, reduce manual work, and manage operations more efficiently.
+I build mobile applications, business systems, and AI-enabled software that help organizations digitize processes, automate workflows, and manage operations more efficiently.
 
 Based in Tanzania, with four years of software development experience, including contributions to an ERP system used by three clients.
 
@@ -18,6 +18,7 @@ Based in Tanzania, with four years of software development experience, including
 - **Mobile:** Flutter, Dart, Kotlin
 - **Backend:** Python, Django, Java, Spring Boot
 - **Web & data:** TypeScript, React, PostgreSQL, Firebase, Supabase
+- **AI & automation:** LLM API integration, AI-powered workflows, and AI-assisted engineering with ChatGPT, Claude, and OpenAI Codex
 
 ## Contact
 
