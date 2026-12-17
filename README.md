@@ -2,11 +2,13 @@
 
 **Software Engineer · Founder of [Busara Digital](https://busaradigital.com/)**
 
-Based in Tanzania. I build mobile applications, backend systems, and business software that simplify real-world operations.
+I build mobile applications and business systems that help organizations digitize processes, reduce manual work, and manage operations more efficiently.
+
+Based in Tanzania, with four years of software development experience, including contributions to an ERP system used by three clients.
 
 ## Selected projects
 
-- **[Sala Katoliki](https://github.com/fredy-me/sala-katoliki)** — Catholic prayer application for Swahili and English speakers.
+- **[Sala Katoliki](https://github.com/fredy-me/sala-katoliki)** — Bilingual Catholic prayer application with **7,000+ downloads**. [Google Play](https://play.google.com/store/apps/details?id=com.busaradigital.salakatoliki)
 - **[Sokofy POS](https://play.google.com/store/apps/details?id=com.busaradigital.sokofy)** — Sales and inventory management for small businesses.
 - **Documents Scanner PDF** — Android application for document scanning and PDF creation.
 - **ParishOS** — Financial and operational management for Catholic parishes.
