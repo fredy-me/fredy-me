@@ -2,24 +2,30 @@
 
 **Software Engineer · Founder of [Busara Digital](https://busaradigital.com/)**
 
-I build mobile applications, business systems, and AI-enabled software that help organizations digitize processes, automate workflows, and manage operations more efficiently.
+I build and ship software that helps businesses and institutions replace manual processes with digital systems. Based in Tanzania, with four years of software development experience.
 
-Based in Tanzania, with four years of software development experience, including contributions to an ERP system used by three clients.
+## Impact
 
-## Selected projects
+- **7,000+ downloads** — Built and published [Sala Katoliki](https://play.google.com/store/apps/details?id=com.busaradigital.salakatoliki), a bilingual Catholic prayer application.
+- **3 clients in production** — Contributed to an ERP system supporting real-world business operations.
 
-- **[Sala Katoliki](https://github.com/fredy-me/sala-katoliki)** — Bilingual Catholic prayer application with **7,000+ downloads**. [Google Play](https://play.google.com/store/apps/details?id=com.busaradigital.salakatoliki)
-- **[Sokofy POS](https://play.google.com/store/apps/details?id=com.busaradigital.sokofy)** — Sales and inventory management for small businesses.
-- **Documents Scanner PDF** — Android application for document scanning and PDF creation.
-- **ParishOS** — Financial and operational management for Catholic parishes.
+## What I do
+
+- **Mobile engineering** — Build and publish practical Android applications and cross-platform products.
+- **Business systems & backend engineering** — Design APIs, databases, and operational software that connect business processes and reduce manual work.
+- **AI integration & automation** — Integrate language models into software and automate workflows, using ChatGPT, Claude, and OpenAI Codex throughout development.
+
+## Selected work
+
+| Project | Purpose |
+| --- | --- |
+| [Sala Katoliki](https://github.com/fredy-me/sala-katoliki) | Accessible Catholic prayers in Swahili and English |
+| [Sokofy POS](https://play.google.com/store/apps/details?id=com.busaradigital.sokofy) | Sales and inventory management for small businesses |
+| Documents Scanner PDF | Document scanning and PDF creation on Android |
+| ParishOS | Financial and operational management for Catholic parishes |
 
 ## Core technologies
 
-- **Mobile:** Flutter, Dart, Kotlin
-- **Backend:** Python, Django, Java, Spring Boot
-- **Web & data:** TypeScript, React, PostgreSQL, Firebase, Supabase
-- **AI & automation:** LLM API integration, AI-powered workflows, and AI-assisted engineering with ChatGPT, Claude, and OpenAI Codex
+Flutter · Kotlin · Python · Django · Java · Spring Boot · TypeScript · React · PostgreSQL · Firebase · Supabase · LLM APIs
 
-## Contact
-
-[Website](https://busaradigital.com/) · [LinkedIn](https://www.linkedin.com/in/melkizedek-antony/) · [Email](mailto:fredymelkizedek@gmail.com)
+[Busara Digital](https://busaradigital.com/) · [LinkedIn](https://www.linkedin.com/in/melkizedek-antony/) · [Email](mailto:fredymelkizedek@gmail.com)
